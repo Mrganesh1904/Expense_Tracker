@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-03-07",
+    "amount": 500.0,
+    "category": "Travel",
+    "description": "auto"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": 1000.0,
+    "category": "food",
+    "description": "biryani"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": 1000000.0,
+    "category": "travel",
+    "description": "flight"
+  }
+]
